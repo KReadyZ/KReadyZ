@@ -1,55 +1,34 @@
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="KReadyZ — Full-Stack Web Developer" />
+  <img src="./assets/header.svg" width="100%" alt="Kadek Ready — Web Developer" />
 </div>
 
 <br />
+
+Hi, I'm **Kadek Ready** — a web developer based in **Bali, Indonesia**.  
+I mostly work with **Laravel, PHP, and JavaScript** to build web portals, internal dashboards, and lightweight utility apps.
+
+<br />
+
+### Tech Stack
 
 <div align="center">
-  <img src="./assets/bento.svg" width="100%" alt="Tech Stack & Engineering Bento Dashboard" />
+  <img src="./assets/stack-marquee.svg" width="100%" alt="Running Tech Stack Logos" />
 </div>
 
 <br />
 
-### ✦ Selected Works
+### Selected Projects
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <a href="https://github.com/KReadyZ/denpasarinstitute">
-          <img src="./assets/proj-denpasar.svg" width="100%" alt="denpasarinstitute" />
-        </a>
-      </td>
-      <td align="center" width="50%">
-        <a href="https://github.com/KReadyZ/thkbali">
-          <img src="./assets/proj-thkbali.svg" width="100%" alt="thkbali" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="50%">
-        <a href="https://github.com/KReadyZ/smart-class-monitor">
-          <img src="./assets/proj-smartclass.svg" width="100%" alt="smart-class-monitor" />
-        </a>
-      </td>
-      <td align="center" width="50%">
-        <a href="https://github.com/KReadyZ/qpay-app">
-          <img src="./assets/proj-qpay.svg" width="100%" alt="qpay-app" />
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [**denpasarinstitute**](https://github.com/KReadyZ/denpasarinstitute) | Institutional web platform with modular Laravel Blade views. | `Laravel` `Blade` `PHP` `JS` |
+| [**thkbali**](https://github.com/KReadyZ/thkbali) | Web portal for Tri Hita Karana Bali with custom interactive UI. | `Laravel` `Blade` `PHP` `CSS` |
+| [**smart-class-monitor**](https://github.com/KReadyZ/smart-class-monitor) | Web-based smart classroom monitoring and tracking system. | `PHP` `Blade` `JS` |
+| [**qpay-app**](https://github.com/KReadyZ/qpay-app) | Lightweight digital payment interface built with vanilla web tech. | `HTML5` `JavaScript` |
 
 <br />
 
-### ✦ Telemetry & Activity
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=KReadyZ&theme=tokyonight&hide_border=true&background=0D111A&border=242E47&ring=7AA2F7&fire=F7768E&currStreakLabel=7DCFFF&sideLabels=A9B1D6&dates=565F89" alt="GitHub Streak" />
-</div>
-
-<br />
+### Activity
 
 <div align="center">
   <picture>
@@ -61,22 +40,9 @@
 
 <br />
 
-### ✦ Connect
+### Contact
 
-<p align="center">
-  <a href="https://github.com/KReadyZ">
-    <img src="https://img.shields.io/badge/GitHub-@KReadyZ-0d111a?style=for-the-badge&logo=github&logoColor=7aa2f7&labelColor=151b2b" alt="GitHub" />
-  </a>
-  <a href="mailto:kadekreadyudianapriananda@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Say%20Hello-0d111a?style=for-the-badge&logo=gmail&logoColor=f7768e&labelColor=151b2b" alt="Email" />
-  </a>
-  <a href="https://github.com/KReadyZ?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-Explore-0d111a?style=for-the-badge&logo=git&logoColor=7dcfff&labelColor=151b2b" alt="Repositories" />
-  </a>
+<p align="left">
+  <a href="https://github.com/KReadyZ"><img src="https://img.shields.io/badge/GitHub-@KReadyZ-161b22?style=flat-square&logo=github&logoColor=e6edf3" alt="GitHub" /></a>
+  <a href="mailto:kadekreadyudianapriananda@gmail.com"><img src="https://img.shields.io/badge/Email-kadekreadyudianapriananda@gmail.com-161b22?style=flat-square&logo=gmail&logoColor=ea4335" alt="Email" /></a>
 </p>
-
-<br />
-
-<div align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Footer" />
-</div>
